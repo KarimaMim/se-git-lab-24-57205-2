@@ -1,0 +1,10 @@
+
+User Story: T-01
+
+As a Customer Support,
+I want to log in to the support dashboard,
+So that I can access customer service tools.
+
+Acceptance Criteria:
+1. Only authorized support accounts can log in.
+2. Successful login opens the support dashboard.
